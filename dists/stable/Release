@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 26 Dec 2026 10:21:58 +0000
+Description: alphai-tui, terminal stock dashboard
+Label: alphai-tui
+Origin: alphai-tui
+Suite: stable
+MD5Sum:
+ e26d8f8d52b351bc69c396cb6cb0d4f0             3066 main/binary-amd64/Packages
+ 2c51cbf31647d125947a0d935b855c3c             1080 main/binary-amd64/Packages.gz
+ dfa032134451f1a5bb66c3c633335a98             3066 main/binary-arm64/Packages
+ 402317c40fc49a1f2a624cca81a2b9c1             1078 main/binary-arm64/Packages.gz
+SHA1:
+ 1c68714b7ce08ec96c87429fd25816ad356d78eb             3066 main/binary-amd64/Packages
+ 169745c206cd790edc2a15a8eabcf147fe375b25             1080 main/binary-amd64/Packages.gz
+ 2c6c90c73bc1b5a61f11a249e2809ba5eccc8e75             3066 main/binary-arm64/Packages
+ 386d19fc91d33d79f311cf8ec88fedbda0495c2c             1078 main/binary-arm64/Packages.gz
+SHA256:
+ c0c44221f603466c75a01cdcbc718e9412f9aa5908672366bf78a0e38f848499             3066 main/binary-amd64/Packages
+ e9ebbbbeb183ebacbbafe08866976b4f95b28b33289fda5e3957a16f734259eb             1080 main/binary-amd64/Packages.gz
+ 7755a0fb76989fdc8c2f3d315a204f2b6b931809d8d87f8a52dc7a5b3e27f31d             3066 main/binary-arm64/Packages
+ ac84c0feda18f62c88a406859b664908fce187606825434950c498b98f6df80b             1078 main/binary-arm64/Packages.gz
+SHA512:
+ d8d95f4d6435b1f61dc6f9c95d60b9c481a93ae2759a25bce2720ce4b28b82d47b867a4469d6f498c829686d0855de00a3fb426f5376a17987a2d45b405661ac             3066 main/binary-amd64/Packages
+ 40595b98dc10f65f0c60a434b79a13258c10bb369efe15a6dce827f0f296d96fd65746fceb6f15729f6229dbed62142e240ee791123923388bcfe807f58c24df             1080 main/binary-amd64/Packages.gz
+ ac30061591e677863f69b49f83e3ca2dfb5ebf32429fc8b13c5ac5e055880cc039c6e4448ef1bca796f581433d2bb3f0936149671961978b828789eb12a71f91             3066 main/binary-arm64/Packages
+ d4d282a679c8f4a22054ab860b0e3fb8f273c364389b9e54d2b79718afc3f0a1756836927ba5485b40d5f7cdefbe9950ccdc06b1faa66fcaeafde0f2af154f88             1078 main/binary-arm64/Packages.gz

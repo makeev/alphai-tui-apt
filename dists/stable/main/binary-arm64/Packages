@@ -1,0 +1,69 @@
+Package: alphai-tui
+Architecture: arm64
+Version: 0.46.2
+Priority: optional
+Section: utils
+Maintainer: Mikhail Makeev <mihail.makeev@gmail.com>
+Installed-Size: 13168
+Depends: libc6 (>= 2.35)
+Filename: pool/main/a/alphai-tui/alphai-tui_0.46.2_arm64.deb
+Size: 4012422
+MD5sum: df65ced845f23b39351ee0a1a99fafc2
+SHA1: 672d011638eae813db23f0134c7590a752a14967
+SHA256: 1fd392391790bfbe18bb581fe47ede7d5805c83a4a7287403577352f4b33240f
+SHA512: 60e2d11ef2b1aaea0fc425f4cd2d798ebf1e53efecc91044406dcf9481331f497a57b7f377c34e22a0577d605aecd2756c8e55c366599f126f37428073499b72
+Homepage: https://github.com/makeev/alphai-tui
+Description: terminal stock dashboard with news and insider activity
+ Live quotes and interactive charts in the terminal, next to AI scored
+ financial news and SEC Form 4 insider transactions from the AlphAI API.
+ .
+ Quotes and charts need no account at all (Yahoo by default, Finnhub and
+ Alpaca optional). The news, sentiment and insider views read a free
+ AlphAI key from the config file or the environment.
+
+Package: alphai-tui
+Architecture: arm64
+Version: 0.47.0
+Priority: optional
+Section: utils
+Maintainer: Mikhail Makeev <mihail.makeev@gmail.com>
+Installed-Size: 13168
+Depends: libc6 (>= 2.35)
+Filename: pool/main/a/alphai-tui/alphai-tui_0.47.0_arm64.deb
+Size: 4016506
+MD5sum: 2528a2f5faf627a3dd8d472c515dadbf
+SHA1: c64f70a29f1e1f215636df71710d3af51a761932
+SHA256: fe53aa6a4d94cdf320e269d2d394690fe2ea4894537c495ed6c7287ead3a374b
+SHA512: 04fc32f8a1fd2ece848a3c47f965dac09b44777dd41c70c984e52a4763cddac97a28ad74a441c551b55fa9054c3760b51dcc824d12c29c19bcf2f3ea23baa523
+Homepage: https://github.com/makeev/alphai-tui
+Description: terminal stock dashboard with news and insider activity
+ Live quotes and interactive charts in the terminal, next to AI scored
+ financial news and SEC Form 4 insider transactions from the AlphAI API.
+ .
+ Quotes and charts need no account at all (Yahoo by default, Finnhub and
+ Alpaca optional). The news, sentiment and insider views read a free
+ AlphAI key from the config file or the environment.
+
+Package: alphai-tui
+Architecture: arm64
+Version: 0.48.0
+Priority: optional
+Section: utils
+Maintainer: Mikhail Makeev <mihail.makeev@gmail.com>
+Installed-Size: 13556
+Depends: libc6 (>= 2.35)
+Filename: pool/main/a/alphai-tui/alphai-tui_0.48.0_arm64.deb
+Size: 4138674
+MD5sum: bd456afd7a6c5d48fef0ddbbc1a3759d
+SHA1: 69ce6531eb0cc1622ddc3644e828c532fb457947
+SHA256: e393095d7ddc1c98e690091f1495fd148dbc2664a913d0c03ec1f07b5249d508
+SHA512: 28d8170ebc052d96b69f7220c7cf27637516b02c3ce7a8b4731224ac0acd1965dcc876b596cdc152609f49cf9642b27b090986b0fbc608bba99d63e2236c82fc
+Homepage: https://github.com/makeev/alphai-tui
+Description: terminal stock dashboard with news and insider activity
+ Live quotes and interactive charts in the terminal, next to AI scored
+ financial news and SEC Form 4 insider transactions from the AlphAI API.
+ .
+ Quotes and charts need no account at all (Yahoo by default, Finnhub and
+ Alpaca optional). The news, sentiment and insider views read a free
+ AlphAI key from the config file or the environment.
+
